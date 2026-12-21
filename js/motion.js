@@ -197,42 +197,58 @@
   });
 
   /* ---------- Filters: Flip between layouts ---------- */
+  /* Filter change: the visible blocks fade out, then the chosen ones fade in.
+     Nothing overlaps, so no images flash on screen. */
+  var filterTl = null;
+
   window.festivalFlip = function (blocks, apply) {
     if (!ctxRef.motion || a11yOn()) {
       apply();
       return;
     }
 
-    var state = Flip.getState(blocks);
-    apply();
+    var list = gsap.utils.toArray(blocks);
+    var shown = list.filter(function (el) {
+      return !el.hidden;
+    });
 
-    Flip.from(state, {
-      duration: 0.55,
-      ease: "power3.inOut",
-      absolute: true,
-      onEnter: function (els) {
-        return gsap.fromTo(els, {
-          autoAlpha: 0,
-          y: 24
-        }, {
-          autoAlpha: 1,
-          y: 0,
-          duration: 0.5,
-          delay: 0.15
-        });
-      },
-      onLeave: function (els) {
-        return gsap.to(els, {
-          autoAlpha: 0,
-          y: -12,
-          duration: 0.25,
-          ease: "power2.out"
-        });
-      },
+    if (filterTl) {
+      filterTl.progress(1).kill();
+    }
+
+    filterTl = gsap.timeline({
       onComplete: function () {
-        ScrollTrigger.refresh();
+        filterTl = null;
       }
     });
+
+    filterTl.to(shown, {
+      autoAlpha: 0,
+      duration: 0.16,
+      ease: "power1.out"
+    })
+      .add(function () {
+        apply();
+        gsap.set(list, { clearProps: "opacity,visibility,transform" });
+        var next = list.filter(function (el) {
+          return !el.hidden;
+        });
+        gsap.set(next, { autoAlpha: 0, y: 18 });
+        ScrollTrigger.refresh();
+      })
+      .add(function () {
+        var next = list.filter(function (el) {
+          return !el.hidden;
+        });
+        gsap.to(next, {
+          autoAlpha: 1,
+          y: 0,
+          duration: 0.4,
+          ease: "power2.out",
+          stagger: 0.06,
+          clearProps: "transform"
+        });
+      });
   };
 
   /* Rows inside the weekend block when switching Saturday / Sunday */
