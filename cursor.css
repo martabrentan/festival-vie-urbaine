@@ -1,0 +1,129 @@
+/* =========================================================
+   Custom cursors – see js/cursor.js
+   ========================================================= */
+
+/* Hide the system cursor only where the custom one runs */
+.has-cursor,
+.has-cursor * {
+  cursor: none !important;
+}
+
+/* Text fields keep the normal text cursor */
+.has-cursor input,
+.has-cursor textarea {
+  cursor: text !important;
+}
+
+/* ---------- Viewfinder (option 1) ---------- */
+
+.vf {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  pointer-events: none;
+  --c: var(--vf-ink);
+  --len: 16px;
+  --w: 3px;
+  filter:
+    drop-shadow(0 0 1px var(--cream-90))
+    drop-shadow(0 0 2px var(--cream-60));
+}
+
+.vf-c {
+  position: absolute;
+  width: var(--len);
+  height: var(--len);
+  border-color: var(--c);
+  border-style: solid;
+  border-width: 0;
+  transition: border-color 0.2s ease;
+}
+
+.vf-tl {
+  top: 0;
+  left: 0;
+  border-top-width: var(--w);
+  border-left-width: var(--w);
+}
+
+.vf-tr {
+  top: 0;
+  right: 0;
+  border-top-width: var(--w);
+  border-right-width: var(--w);
+}
+
+.vf-bl {
+  bottom: 0;
+  left: 0;
+  border-bottom-width: var(--w);
+  border-left-width: var(--w);
+}
+
+.vf-br {
+  bottom: 0;
+  right: 0;
+  border-bottom-width: var(--w);
+  border-right-width: var(--w);
+}
+
+.vf-dot {
+  position: absolute;
+  top: var(--dy);
+  left: var(--dx);
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background-color: var(--c);
+}
+
+/* Locked on a clickable element: corners turn orange */
+.vf.is-locked {
+  --c: var(--orange-bright);
+  --len: 26px;
+  --w: 4px;
+}
+
+/* ---------- Projector light (option 2) ---------- */
+
+.spot {
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      circle var(--r) at var(--x) var(--y),
+      var(--lamp-30) 0%,
+      var(--lamp-12) 45%,
+      var(--clear) 70%
+    ),
+    radial-gradient(
+      circle calc(var(--r) * 2.6) at var(--x) var(--y),
+      var(--clear) 22%,
+      var(--shade-60) 100%
+    );
+  mix-blend-mode: normal;
+}
+
+.spot-dot {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--cream);
+  pointer-events: none;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.spot-dot.is-link {
+  background-color: var(--orange-bright);
+  box-shadow: 0 0 0 6px var(--orange-25);
+}

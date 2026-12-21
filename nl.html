@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta
+    name="author"
+    content="Marta Brentan – design and development"
+  >
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  >
+  <title>Festival de la vie urbaine · Elsene, Brussel · Februari–maart 2027</title>
+  <meta
+    name="description"
+    content="Ontdek het Festival de la vie urbaine in Elsene, Brussel: gratis filmvertoningen, theaterworkshops, fototentoonstellingen en debatten. Februari–maart 2027. Inschrijven is verplicht."
+  >
+  <link
+    rel="icon"
+    href="img/favicon.svg"
+    type="image/svg+xml"
+  >
+  <link
+    rel="apple-touch-icon"
+    href="img/favicon-180.png"
+  >
+
+  <!-- Accessible mode: applied before paint to avoid a flash -->
+  <script>
+    document.documentElement.classList.add("js");
+    try {
+      if (localStorage.getItem("a11y") === "on") {
+        document.documentElement.classList.add("a11y-on");
+      }
+    } catch (e) {}
+  </script>
+
+  <link
+    rel="stylesheet"
+    href="css/site.css"
+  >
+  <link
+    rel="stylesheet"
+    href="css/motion.css"
+  >
+  <link
+    rel="stylesheet"
+    href="css/intro.css"
+  >
+  <link
+    rel="stylesheet"
+    href="css/cursor.css"
+  >
+  <link
+    rel="stylesheet"
+    href="css/a11y.css"
+  >
+</head>
+
+<body
+  class="is-loading"
+  data-cursor="viewfinder"
+  data-footer="photo"
+  data-day="all"
+  data-version="b"
+>
+
+  <!-- ===================== OPENING: COUNTDOWN 3-2-1 + CURTAIN ===================== -->
+  <div
+    class="intro"
+    id="intro"
+    aria-hidden="true"
+  >
+    <div class="intro-half intro-half--top"></div>
+    <div class="intro-half intro-half--bottom"></div>
+    <div class="intro-stage">
+      <div class="leader">
+        <span class="leader-sweep"></span>
+        <span class="leader-ring leader-ring--outer"></span>
+        <span class="leader-ring leader-ring--inner"></span>
+        <span class="leader-cross leader-cross--h"></span>
+        <span class="leader-cross leader-cross--v"></span>
+        <span class="leader-num leader-num--3">3</span>
+        <span class="leader-num leader-num--2">2</span>
+        <span class="leader-num leader-num--1">1</span>
+      </div>
+      <span class="intro-grain"></span>
+      <span class="intro-vignette"></span>
+    </div>
+  </div>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <a
+      class="logo"
+      href="#top"
+    >Festival de la VIE URBAINE</a>
+
+    <button
+      class="a11y-toggle"
+      type="button"
+      aria-pressed="false"
+      title="Toegankelijke versie met hoog contrast"
+    >
+      <svg
+        viewBox="0 0 24 24"
+        width="22"
+        height="22"
+        aria-hidden="true"
+        focusable="false"
+      >
+        <circle
+          cx="12"
+          cy="4"
+          r="2.3"
+          fill="currentColor"
+        />
+        <path
+          d="M4 8 L20 8 M12 8.4 L12 14 M12 14 L8.6 21.5 M12 14 L15.4 21.5"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        />
+      </svg>
+      <span class="a11y-label">Toegankelijkheid</span>
+    </button>
+
+    <nav
+      class="lang"
+      aria-label="Taal"
+    >
+      <a
+        href="index.html"
+        lang="en"
+      >EN</a>
+      <a
+        href="fr.html"
+        lang="fr"
+      >FR</a>
+      <a
+        href="nl.html"
+        aria-current="page"
+        lang="nl"
+      >NL</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <img
+        class="hero-img"
+        src="img/hero-street.jpg"
+        alt="Een skater rijdt over een plein in Elsene, zwart-witfoto van Aurora Grazioli"
+      >
+      <p class="hero-info">
+        <span>Februari–maart 2027</span>
+        <span>Elsene, Brussel</span>
+      </p>
+
+      <!-- Growing sizes with the poster's orange marks -->
+      <div class="hero-content hero-content--b">
+        <h1 class="hero-title hero-title--b"><span class="hb-1">Festival de la</span><span class="hb-2"> VIE </span><span class="hb-3">URBAINE</span></h1>
+        <svg
+          class="hero-marks"
+          viewBox="0 0 90 100"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <path d="M14 46 L34 8" />
+          <path d="M22 62 L64 32" />
+          <path d="M30 78 L80 62" />
+        </svg>
+        <a
+          class="btn btn--hero"
+          href="#programme"
+        >Bekijk het programma <span class="arrow">↓</span></a>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section class="about">
+      <h2 class="big-title">Wat is het <span class="o">Festival de la VIE URBAINE</span>?</h2>
+
+      <div class="about-cols">
+        <p>
+          Een cultureel buurtfestival in Elsene, Brussel<br>
+          <strong>Festival de la VIE URBAINE</strong> is een cultureel buurtfestival in Elsene dat onderzoekt hoe we samenleven in de stad, hoe stedelijke ruimtes ons dagelijks leven vormgeven en hoe we ons die ruimtes op een andere manier kunnen voorstellen.<br>
+          Bekijk het programma hieronder en schrijf je in voor de activiteiten die jou interesseren.
+        </p>
+        <p>
+          Via filmvertoningen, creatieve workshops en gesprekken met filmmakers, lokale instellingen en buurtorganisaties creëert het festival mogelijkheden om ideeën en perspectieven uit te wisselen over de stad waarin we wonen.<br>
+          <strong>Alle activiteiten zijn gratis, maar inschrijven is verplicht.</strong>
+          Ontdek het programma en doe mee!
+        </p>
+        <p>
+          Een van de belangrijkste doelstellingen van het festival is om verschillende generaties en doelgroepen samen te brengen. Kinderen, jongeren, volwassenen en ouderen beleven dezelfde buurt immers vaak op heel verschillende manieren. Door in dialoog te gaan met elkaar, wil het festival het stedelijke leven, de openbare ruimte en het lokale stadsbeleid tastbaarder, toegankelijker en bespreekbaarder maken.
+        </p>
+      </div>
+
+      <!-- Programme ticker -->
+      <a
+        class="ticker"
+        href="#programme"
+        aria-label="Naar het programma"
+      >
+        <span class="ticker-track">
+          <span class="ticker-set">
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+          </span>
+          <span
+            class="ticker-set"
+            aria-hidden="true"
+          >
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+            <span>HET PROGRAMMA <u>↓</u></span>
+          </span>
+        </span>
+      </a>
+    </section>
+
+    <!-- ===================== FREE BAND ===================== -->
+    <section class="free-band">
+      <p class="free-title">
+        Alle activiteiten zijn gratis.<br> Inschrijven is verplicht.
+      </p>
+    </section>
+
+    <!-- ===================== FILTERS ===================== -->
+    <section
+      class="filters"
+      id="programme"
+    >
+      <h2 class="big-title big-title--center">Wanneer ben je <span class="o">vrij</span>?</h2>
+
+      <div
+        class="filter-rows"
+        role="group"
+        aria-label="Filter het programma"
+      >
+        <div class="filter-row">
+          <span class="filter-label">Dag</span>
+          <div class="pills">
+            <button
+              class="pill is-active"
+              type="button"
+              data-filter="day"
+              data-value="all"
+              aria-pressed="true"
+            >Alles</button>
+            <button
+              class="pill"
+              type="button"
+              data-filter="day"
+              data-value="fri"
+              aria-pressed="false"
+            >Vrijdag 26/02</button>
+            <button
+              class="pill pill--2l"
+              type="button"
+              data-filter="day"
+              data-value="wk"
+              aria-pressed="false"
+            >Za 27/02 en<br>zo 28/02</button>
+            <button
+              class="pill"
+              type="button"
+              data-filter="day"
+              data-value="sat6"
+              aria-pressed="false"
+            >Zaterdag 06/03</button>
+            <button
+              class="pill"
+              type="button"
+              data-filter="day"
+              data-value="sat13"
+              aria-pressed="false"
+            >Zaterdag 13/03</button>
+            <button
+              class="pill pill--2l"
+              type="button"
+              data-filter="day"
+              data-value="march"
+              aria-pressed="false"
+            >Maart,<br>datum volgt</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="programme"
+      aria-live="polite"
+    >
+
+      <!-- ===================== FRIDAY ===================== -->
+      <section
+        class="block block--friday fx"
+        data-days="fri"
+      >
+        <div class="block-top">
+          <div class="block-text">
+            <h3 class="block-title">Vrijdag 26/02</h3>
+            <p class="block-sub">
+              Kom naar een avond waar lokale cinema, live optredens en straatfotografie samenkomen.
+            </p>
+            <p class="meta meta--when">VRIJDAG 26/02/2027 - 18:00 / 21:00</p>
+            <a
+              class="meta meta--place"
+              href="https://maps.google.com/?q=Maison+du+Quartier+du+Malibran+Ixelles"
+              target="_blank"
+              rel="noopener"
+            >WIJKHUIS MALIBRAN, ELSENE</a>
+
+            <p class="lead-bold">Op het programma:</p>
+
+            <dl class="agenda">
+              <dt>18:00</dt>
+              <dd>Opening van de straatfotografie tentoonstelling</dd>
+              <dt>18:30–19:30</dt>
+              <dd>
+                Vertoning van twee kortfilms: <em>Petits bonhommes, les uns à côté des autres</em> en <em>Une place au soleil</em>. Beide films verkennen de openbare ruimte en het dagelijkse leven in Elsene. Na de vertoning volgt een gesprek met de regisseurs.
+                <a
+                  class="link-strong"
+                  href="#films"
+                >Lees hieronder de synopsis <u>↓</u></a>
+              </dd>
+              <dt>19:30–21:00</dt>
+              <dd>
+                Gezellig aperitief, met artistieke optredens en verrassingen georganiseerd door het
+                <a
+                  class="link-strong"
+                  href="https://www.instagram.com/upaljac.collective/"
+                  target="_blank"
+                  rel="noopener"
+                >collectief Upaljač</a>.
+              </dd>
+            </dl>
+
+            <p class="note">
+              <strong>Taal:</strong> de films worden vertoond in het Frans met Engelse ondertiteling.
+            </p>
+          </div>
+
+          <aside class="reg-box">
+            <p class="reg-title">Eén inschrijving voor de hele avond <span aria-hidden="true">↓</span></p>
+            <p class="reg-cap reg-cap--soft">NIET TE MISSEN!</p>
+            <!-- FORM: Friday evening -->
+            <a
+              class="btn btn--reg"
+              data-activity="friday"
+              href="https://docs.google.com/forms/d/e/1FAIpQLScNIAQo289bTEONwLBeewFakZ-83_NaPwIm1hGxgKtZY7Abqw/viewform"
+              target="_blank"
+              rel="noopener"
+            >Schrijf je hier in</a>
+          </aside>
+        </div>
+
+        <p
+          class="marker"
+          aria-label="Een avond om niet te missen!"
+        >
+          <span
+            class="marker-text"
+            aria-hidden="true"
+          >Een avond om niet te missen!</span>
+        </p>
+
+        <div
+          class="tickets"
+          id="films"
+        >
+          <!-- Ticket 1 -->
+          <article class="ticket">
+            <div class="ticket-main">
+              <img
+                src="img/petits-bonhommes-rabbit.jpg"
+                alt="Beeld uit de film Petits bonhommes, les uns à côté des autres"
+                loading="lazy"
+              >
+              <div class="ticket-body">
+                <span class="ticket-label">Kortfilm · Vertoning + gesprek</span>
+                <h4 class="ticket-title">Petits bonhommes, les uns à côté des autres</h4>
+                <p class="ticket-meta">Van Shadia Boudaka en Clara Beaudoux · 19 minuten</p>
+                <div class="ticket-text">
+                  <p>
+                    Een openbaar plein is een plek voor ontmoeting en expressie. Op het Fernand Cocqplein in Elsene delen bewoners en voorbijgangers hun meningen, dromen en vragen<span class="ellipsis">…</span><span class="more">. Zo tonen ze zowel hun verbondenheid met deze plek als hun eigen plaats in de wereld.</span>
+                  </p>
+                  <p class="more">
+                    De film combineert het absurde met de poëzie van het dagelijkse leven en brengt persoonlijke getuigenissen, geënsceneerde scènes en door artificiële intelligentie gegenereerde beelden samen. Zo onderzoekt de film hoe we samenleven in een tijd waarin collectieve banden steeds kwetsbaarder worden.
+                  </p>
+                </div>
+                <button
+                  class="syn"
+                  type="button"
+                  aria-expanded="false"
+                >Synopsis <span class="syn-sign">+</span></button>
+              </div>
+            </div>
+            <div class="ticket-stub">
+              <div>
+                <span class="ticket-label">Vrijdag</span>
+                <p class="stub-date">26/02</p>
+                <p class="stub-time">18:30–19:30</p>
+                <p class="stub-place">Wijkhuis Malibran, Elsene</p>
+              </div>
+              <p class="stub-free">Gratis · Frans, Engelse ondertiteling</p>
+            </div>
+          </article>
+
+          <!-- Ticket 2 -->
+          <article class="ticket">
+            <div class="ticket-main">
+              <img
+                class="img-feet"
+                src="img/une-place-au-soleil-feet.jpg"
+                alt="Beeld uit de film Une place au soleil"
+                loading="lazy"
+              >
+              <div class="ticket-body">
+                <span class="ticket-label">Kortfilm · Vertoning + gesprek</span>
+                <h4 class="ticket-title">Une place au soleil</h4>
+                <p class="ticket-meta">Van Clara Beaudoux · 21 minuten</p>
+                <div class="ticket-text">
+                  <p>
+                    In het voorjaar van 2020, toen België tijdens de COVID-19-pandemie in lockdown ging, begon filmmaakster Clara Beaudoux de wereld vanuit haar raam te observeren<span class="ellipsis">…</span><span class="more">. Gelukkig keek haar raam uit op een van de grootste pleinen van het Brussels Gewest: een plek om elkaar te ontmoeten, voorbij te lopen en te spelen.</span>
+                  </p>
+                  <p class="more">
+                    De dagen ontvouwen zich via kleine, onverwachte gebeurtenissen, beelden van buitenaf en geluiden van binnenuit. Langzaam komen mensen uit het decor naar voren en delen ze hun verhalen over een uitzicht dat hun enige horizon was geworden.
+                  </p>
+                </div>
+                <button
+                  class="syn"
+                  type="button"
+                  aria-expanded="false"
+                >Synopsis <span class="syn-sign">+</span></button>
+              </div>
+            </div>
+            <div class="ticket-stub">
+              <div>
+                <span class="ticket-label">Vrijdag</span>
+                <p class="stub-date">26/02</p>
+                <p class="stub-time">18:30–19:30</p>
+                <p class="stub-place">Wijkhuis Malibran, Elsene</p>
+              </div>
+              <p class="stub-free">Gratis · Frans, Engelse ondertiteling</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== SATURDAY & SUNDAY ===================== -->
+      <section
+        class="block block--weekend fx"
+        data-days="wk"
+      >
+        <div class="block-top">
+          <div class="block-text">
+            <h3 class="block-title">
+              Zaterdag 27/02<br>en zondag 28/02
+            </h3>
+            <p class="block-sub block-sub--wide">
+              Kom naar twee dagen vol theater, waar verschillende generaties samenkomen rond creativiteit, expressie en gezamenlijke activiteiten. Of je nu voor het eerst kennismaakt met theater of al graag op de planken staat, deze workshops bieden je de kans om te experimenteren, te oefenen en anderen te ontmoeten.
+            </p>
+            <p class="meta meta--when">ZATERDAG 27/02/2027&nbsp; 11:00 / 18:00 // ZONDAG 28/02/2027 11:00 / 13:00</p>
+            <a
+              class="meta meta--place"
+              href="https://maps.google.com/?q=Maison+du+Quartier+du+Malibran+Ixelles"
+              target="_blank"
+              rel="noopener"
+            >WIJKHUIS MALIBRAN, ELSENE</a>
+          </div>
+
+          <aside class="reg-box">
+            <p class="reg-title">Je hoeft je niet apart in te schrijven voor zondag!</p>
+            <p class="reg-cap">MAXIMAAL 15 PERSONEN PER WORKSHOP</p>
+            <!-- FORM: weekend workshops (choice of workshop + lunch questions) -->
+            <a
+              class="btn btn--reg"
+              data-activity="weekend"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSf-MOpnrXhQmGMYDkOOS91Wb3xqGpQfMNChTpcXB5hurhVGCg/viewform"
+              target="_blank"
+              rel="noopener"
+            >Schrijf je hier in</a>
+          </aside>
+        </div>
+
+        <div class="block-body">
+          <p>
+            Op zaterdag starten we met afzonderlijke workshops voor kinderen (4–8 jaar), volwassenen (15 jaar en ouder) en senioren (55 jaar en ouder). Elke groep krijgt zo de kans om theater op zijn eigen manier te ontdekken. Op zondag komen alle deelnemers samen voor een gezamenlijke workshop, waar ze ervaringen kunnen delen en zich over de generaties heen kunnen uitdrukken.
+          </p>
+          <p>
+            <strong>Opgelet:</strong> wie zich inschrijft voor een van de workshops op zaterdag, is automatisch ook ingeschreven voor de sessie op zondag (11:00–13:00). Je hoeft je dus niet afzonderlijk voor zondag in te schrijven.
+          </p>
+
+          <dl class="agenda agenda--weekend">
+            <dt>Za 27, 11:00–13:00</dt>
+            <dd>Theaterworkshop voor volwassenen (15+)</dd>
+            <dt>Za 27, 13:00–14:00</dt>
+            <dd>
+              Gezamenlijke lunch<br>
+              Een gezamenlijke lunch voor deelnemers die op zaterdag aan een van de theaterworkshops deelnemen. Een gezellig moment om elkaar te ontmoeten, ervaringen uit te wisselen en samen tijd door te brengen.<br>
+              <em>De lunch is optioneel. Geef op het inschrijvingsformulier aan of je graag mee-eet.</em>
+            </dd>
+            <dt>Za 27, 14:00–15:30</dt>
+            <dd>Theaterworkshop voor kinderen (4–8 jaar)</dd>
+            <dt>Za 27, 16:00–18:00</dt>
+            <dd>Theaterworkshop voor senioren (55+)</dd>
+            <dt>Zo 28, 11:00–13:00</dt>
+            <dd>
+              Theaterworkshop voor deelnemers van alle leeftijden. Een extra inschrijving is niet nodig: je inschrijving voor een van de workshops op zaterdag omvat automatisch ook de sessie op zondag.
+            </dd>
+          </dl>
+
+          <p>
+            <strong>Taal:</strong> de workshops worden in het Engels gegeven, maar je kan je ook in het Frans of het Italiaans uitdrukken en in die talen vragen stellen.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== TEACHERS ===================== -->
+      <section
+        class="teachers fx"
+        data-days="wk"
+      >
+        <h2 class="big-title big-title--center">Over de <span class="o">begeleiders</span></h2>
+        <div class="teachers-grid">
+          <article class="teacher">
+            <img
+              class="teacher-photo"
+              src="img/lisa-capaccioli.jpg"
+              alt="Lisa Capaccioli"
+              loading="lazy"
+            >
+            <h3 class="teacher-name">Lisa Capaccioli</h3>
+            <p>
+              Italiaanse theaterregisseur, toneelschrijver, librettist en docent, actief in Italië en België. Ze volgde een opleiding aan de Scuola del Piccolo Teatro in Milaan onder begeleiding van Luca Ronconi en behaalde een master in theater aan de Toneelacademie Maastricht. In haar onderzoek besteedt ze vaak aandacht aan de verhalen van weinig bekende vrouwen en aan vergeten historische perspectieven.
+            </p>
+          </article>
+          <article class="teacher">
+            <img
+              class="teacher-photo teacher-photo--top"
+              src="img/nicola-fogazzi.jpg"
+              alt="Nicola Fogazzi"
+              loading="lazy"
+            >
+            <h3 class="teacher-name">Nicola Fogazzi</h3>
+            <p>
+              Theaterdocent, vertaler en onderzoeker gespecialiseerd in oude literatuur en antropologie. Hij beschikt over ruime pedagogische ervaring in het doceren van theaterliteratuur, publiekswerking en het begeleiden van theaterworkshops voor uiteenlopende doelgroepen.
+            </p>
+          </article>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ===================== MARCH ===================== -->
+    <div class="programme programme--march">
+
+      <!-- ===== Saturday 6 March: reading and creative writing ===== -->
+      <section
+        class="block block--march fx"
+        data-days="sat6"
+      >
+        <div class="block-top">
+          <div class="block-text">
+            <h3 class="block-title">Zaterdag 06/03</h3>
+            <p class="block-sub">Lees- en creatief schrijfatelier voor volwassenen</p>
+            <p class="meta meta--when">ZATERDAG 06/03/2027 - 15:00 / 18:00</p>
+            <a
+              class="meta meta--place"
+              href="https://maps.google.com/?q=Rue+du+Viaduc+133+1050+Ixelles"
+              target="_blank"
+              rel="noopener"
+            >HUIS VAN DE SOLIDARITEIT, VIADUCTSTRAAT 133, 1050 ELSENE</a>
+          </div>
+
+          <aside class="reg-box">
+            <p class="reg-title">Open voor iedereen vanaf 18 jaar</p>
+            <p class="reg-cap reg-cap--soft">NIET TE MISSEN!</p>
+            <!-- FORM: reading and creative writing workshop -->
+            <a
+              class="btn btn--reg"
+              data-activity="writing"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSddr5leWeUJh7Y9CNRX7jXUDdUChI2_Kd05L3Z6oVdmPH-vsw/viewform"
+              target="_blank"
+              rel="noopener"
+            >Schrijf je hier in</a>
+          </aside>
+        </div>
+
+        <div class="block-body">
+          <div class="m-event-cols">
+            <p>
+              Dit begeleide lees- en schrijfatelier is bedoeld voor iedereen met een passie voor lezen die wil ontdekken hoe een verhaal wordt opgebouwd. Aan de hand van zorgvuldig geselecteerde teksten en begeleiding door de begeleiders ontdek je enkele technieken die schrijvers gebruiken om hun verhalen te ontwikkelen en vorm te geven. De geselecteerde teksten omvatten onder meer verhalen in de geest van
+              <a
+                class="link-ig"
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+              >A\polide</a>, het tijdschrift opgericht door de begeleiders, dat de ervaringen en gevoelens onderzoekt van expats die ver van huis wonen.
+            </p>
+            <p>
+              Het atelier brengt expats en Brusselaars samen die een liefde voor verhalen delen en graag ideeën uitwisselen over personages, verhaallijnen en plotwendingen. Tijdens een afsluitende oefening rond het bedenken van een verhaal krijgen deelnemers de kans om zelf te experimenteren met de technieken die schrijvers gebruiken om hun verhalen op te bouwen.
+            </p>
+            <p>
+              Een andere manier om met elkaar in contact te komen en samen tijd door te brengen. Tegelijkertijd biedt het atelier de gelegenheid om het genre van het korte verhaal, vergeten auteurs en werken die vaak als minder belangrijk worden beschouwd, te ontdekken of opnieuw te ontdekken.
+            </p>
+            <p>
+              Het atelier staat open voor iedereen vanaf 18 jaar en omvat voorleesmomenten, oefeningen tijdens de les, groepsgesprekken en creatieve schrijfopdrachten.
+            </p>
+            <p>
+              De begeleiders hanteren de lesmethode die werd ontwikkeld door
+              <a
+                class="link-ig"
+                href="https://www.itacacoloniacreativa.it/project/clio-laboratorio-lettura-londra-bruxelles/"
+                target="_blank"
+                rel="noopener"
+              >Itaca Colonia Creativa</a>, een Italiaanse kunstschool gespecialiseerd in creatief schrijven en andere artistieke disciplines zoals muziek, theater en dans.
+            </p>
+          </div>
+
+        <h4 class="m-sub">Over de <span class="o">begeleiders</span></h4>
+        <div class="teachers-grid teachers-grid--march">
+          <article class="teacher teacher--orange">
+            <img
+              class="teacher-photo"
+              src="img/pietro-cesaro.jpg"
+              alt="Pietro Cesaro"
+              loading="lazy"
+            >
+            <h5 class="teacher-name">Pietro Cesaro</h5>
+            <p>
+              Pietro Cesaro groeide op in de Povlakte en woont sinds zijn zevende in Brussel, waar hij werkt rond milieubeleid. Hij is medeoprichter van Duegradi, een tijdschrift over de klimaatcrisis in Italië, en van het tijdschrift A\polide. Sinds zijn verhuis naar België is hij de Italiaanse taal steeds meer gaan missen. Daarom begon hij korte verhalen te publiceren. Een daarvan verscheen in de bundel <em>Majina, ipotesi per un collasso</em> (Majina: hypotheses voor een ineenstorting), uitgegeven door Wojtek Edizioni in samenwerking met Itaca Colonia Creativa. Hij voelde zich thuis in Lissabon en op Kreta. Vandaag misschien in Brussel, en zeker in bepaalde delen van de Romagna Riviera en het Venetiaanse platteland. Maar bovenal in San Siro.
+            </p>
+          </article>
+          <article class="teacher teacher--orange">
+            <img
+              class="teacher-photo teacher-photo--top"
+              src="img/federico-mascolo.jpg"
+              alt="Federico Mascolo"
+              loading="lazy"
+            >
+            <h5 class="teacher-name">Federico Mascolo</h5>
+            <p>
+              Federico Mascolo werd geboren en groeide op in Rome. Hij woont misschien al te lang in Brussel, waar hij naast het schrijven ook werkt rond klimaatbeleid. A\polide is het tweede tijdschrift waaraan hij heeft meegewerkt, na zijn ervaring bij Duegradi. Zijn andere teksten verschenen in Spaghetti Writers, L’Appeso en Malgrado le Mosche. Hij voelt zich thuis in Rome, op de Cycladen en in een klein dorpje in de Voor-Alpen van Trentino. Sinds enige tijd voelt hij zich, als de dag goed verloopt, zelfs thuis op de zolderverdieping van zijn appartement in Brussel.
+            </p>
+          </article>
+        </div>
+
+        </div>
+      </section>
+
+      <!-- ===== Saturday 13 March: the right to the city ===== -->
+      <section
+        class="block block--march fx"
+        data-days="sat13"
+      >
+        <div class="block-top">
+          <div class="block-text">
+            <h3 class="block-title">Zaterdag 13/03</h3>
+            <p class="block-sub">
+              ‘Het recht op de stad’: een redactionele en creatieve workshop voor kinderen <span class="nowrap">(7–11 jaar)</span>
+            </p>
+            <p class="meta meta--when">ZATERDAG 13/03/2027 - 15:00 / 18:00</p>
+            <a
+              class="meta meta--place"
+              href="https://maps.google.com/?q=Rue+du+Viaduc+133+1050+Ixelles"
+              target="_blank"
+              rel="noopener"
+            >HUIS VAN DE SOLIDARITEIT, VIADUCTSTRAAT 133, 1050 ELSENE</a>
+          </div>
+
+          <aside class="reg-box">
+            <p class="reg-title">Alle materialen worden voorzien en deelname is gratis.</p>
+            <p class="reg-cap reg-cap--soft">NIET TE MISSEN!</p>
+            <!-- FORM: the right to the city -->
+            <a
+              class="btn btn--reg"
+              data-activity="children"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSe6FzXhTPkQR3lPniJ6JAfyuWc8USXh547IkhcZ3RwCcsxtfQ/viewform"
+              target="_blank"
+              rel="noopener"
+            >Schrijf je hier in</a>
+          </aside>
+        </div>
+
+        <div class="block-body block-body--educator">
+
+          <div class="march-text">
+              <p class="b">
+                Enige tijd geleden introduceerde de filosoof Henri Lefebvre het concept van het ‘recht op de stad’. Maar wat betekent dit recht voor ons, als kinderen die in de wijk Elsene wonen?
+              </p>
+              <p>
+                Tijdens deze redactionele en creatieve workshop ontdekken we via beeldende expressie en verbeelding wat kinderen graag in hun buurt zouden willen zien. Misschien een extra zwembad? Of een boerderij met dieren in plaats van een kantoorgebouw?<br> Samen maken we kaarten van onze ideale buurt en bedenken we hoe we in de stad van de toekomst zouden willen leven. Wat hebben we nodig om de wereld te veranderen? Stiften, scharen en lijm!
+              </p>
+          </div>
+        <article class="educator">
+          <img
+            class="educator-photo"
+            src="img/federica-tessari.jpg"
+            alt="Federica Tessari"
+            loading="lazy"
+          >
+          <h3 class="educator-name">Federica Tessari</h3>
+          <p>
+            Journaliste en perscorrespondente in Brussel. Ze werkte eerder met kinderen en verkende samen met hen op creatieve wijze de kracht van woorden.
+          </p>
+        </article>
+        </div>
+      </section>
+
+      <!-- ===== March, date TBC: All of sudden ===== -->
+      <section
+        class="block block--march fx"
+        data-days="march"
+      >
+        <div class="block-top block-top--solo">
+          <div class="block-text">
+            <h3 class="block-title">Maart <span class="tbc-soft">datum volgt</span></h3>
+            <p class="block-sub">
+              Binnenkort: vertoning van ‘All of a Sudden’ van Ryusuke Hamaguchi, in aanwezigheid van de filmploeg. Houd deze pagina in de gaten voor meer info over deze bijzondere filmvertoning!
+            </p>
+          </div>
+        </div>
+
+        <div class="block-body m-film-cols">
+          <div>
+          <p>
+            Dit evenement wordt georganiseerd in samenwerking met de
+            <a
+              class="link-ig"
+              href="https://lux-award.europarl.europa.eu/en"
+              target="_blank"
+              rel="noopener"
+            >LUX Audience Award</a>
+            van het Europees Parlement. En hier kom jij in beeld: na het bekijken van de film kan je
+            <a
+              class="link-ig"
+              href="https://luxaward-rating.europarl.europa.eu/en/"
+              target="_blank"
+              rel="noopener"
+            >een beoordeling geven</a>
+            en mee bepalen wie de winnaar wordt! Door te stemmen maak je bovendien kans op leuke prijzen, waaronder een reis naar het Europees Parlement in Brussel om de prijsuitreiking bij te wonen. Er zijn nog vier andere genomineerde films om te ontdekken. Je kan één keer stemmen voor elke film die je bekijkt.
+            <strong>Hoe meer Europese films je ziet, hoe meer kansen je krijgt om te stemmen en te winnen!</strong>
+          </p>
+          </div>
+          <div>
+          <p>
+            <strong>Synopsis:</strong> Marie-Lou is directrice van een zorginstelling voor ouderen en probeert er een vernieuwende zorgvisie te introduceren, gebaseerd op luisteren en respect voor de waardigheid van de bewoners. Daarbij stuit ze op weerstand van een deel van haar personeel. Haar ontmoeting met Mari, een Japanse theaterregisseur die tegen kanker vecht, zal haar levenspad ingrijpend veranderen. De twee vrouwen bouwen een hechte, ondersteunende vriendschap op en bundelen hun krachten in een gezamenlijke strijd om ‘het onmogelijke mogelijk te maken’.
+          </p>
+          <p>
+            <strong>Taal:</strong> de film wordt vertoond in het Engels met Franse ondertiteling.
+          </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- Shown when an activity is full -->
+  <dialog
+    class="full-dialog"
+    aria-labelledby="full-title"
+  >
+    <h2
+      class="full-title"
+      id="full-title"
+    >Volzet</h2>
+    <p>
+      Deze activiteit is volzet. Stuur een e-mail naar
+      <a href="mailto:grazioliaurora@gmail.com">grazioliaurora@gmail.com</a> om op de wachtlijst te komen. Komt er een plaats vrij, dan laten we het je weten.
+    </p>
+    <div class="full-actions">
+      <a
+        class="btn btn--reg"
+        href="mailto:grazioliaurora@gmail.com"
+      >Mail voor de wachtlijst</a>
+      <button
+        class="full-close"
+        type="button"
+        data-close-dialog
+      >Sluiten</button>
+    </div>
+  </dialog>
+
+  <!-- Naar boven -->
+  <a
+    class="to-top"
+    href="#top"
+  >
+    <svg
+      viewBox="0 0 24 24"
+      width="22"
+      height="22"
+      aria-hidden="true"
+      focusable="false"
+    >
+      <path
+        d="M12 20 L12 5 M5 11.5 L12 4.5 L19 11.5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      />
+    </svg>
+    Naar boven
+  </a>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <section class="loop">
+      <h2 class="loop-title">Blijf op de hoogte</h2>
+      <p class="loop-text">
+        Schrijf je in op onze nieuwsbrief om aankondigingen van het programma en informatie over inschrijvingen van het Festival de la VIE URBAINE rechtstreeks in je mailbox te ontvangen.<br> Geen spam, en je kan je op elk moment uitschrijven.
+      </p>
+      <a
+        class="btn btn--reg"
+        href="https://docs.google.com/forms/d/e/1FAIpQLSd7PuXmKc6Mi42VcWjQtP9msvJ9xOQ8QqmR7YyQOLQWEeNlwA/viewform"
+        target="_blank"
+        rel="noopener"
+      >Schrijf je in op onze nieuwsbrief</a>
+      <a
+        class="loop-ig"
+        href="https://www.instagram.com/cineclubxl/"
+        target="_blank"
+        rel="noopener"
+        aria-label="CineclubXL op Instagram"
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="22"
+          height="22"
+          aria-hidden="true"
+          focusable="false"
+        >
+          <rect
+            x="3"
+            y="3"
+            width="18"
+            height="18"
+            rx="5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <circle
+            cx="12"
+            cy="12"
+            r="4"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+          <circle
+            cx="17.3"
+            cy="6.7"
+            r="1.2"
+            fill="currentColor"
+          />
+        </svg>
+      </a>
+    </section>
+
+    <section class="partners">
+      <h2 class="partners-title">Partners</h2>
+      <div class="partner-marquee">
+        <div class="partner-track">
+          <ul class="partner-set">
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt="Commune d'Ixelles / Gemeente Elsene"
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt="Upaljač Collective"
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt="CineclubXL"
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt="A\polide"
+                >
+              </a>
+            </li>
+          </ul>
+          <ul
+            class="partner-set"
+            aria-hidden="true"
+          >
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+          </ul>
+          <ul
+            class="partner-set"
+            aria-hidden="true"
+          >
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+          </ul>
+          <ul
+            class="partner-set"
+            aria-hidden="true"
+          >
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+          </ul>
+          <ul
+            class="partner-set"
+            aria-hidden="true"
+          >
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+          </ul>
+          <ul
+            class="partner-set"
+            aria-hidden="true"
+          >
+            <li>
+              <a
+                href="https://www.ixelles.be"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-ixl"
+                  src="img/logo-ixelles-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/upaljac.collective/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-upj"
+                  src="img/logo-upjac-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/cineclubxl/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-cxl"
+                  src="img/logo-cineclubxl-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://rivistapolide.substack.com/"
+                target="_blank"
+                rel="noopener"
+                tabindex="-1"
+              >
+                <img
+                  class="logo-apl"
+                  src="img/logo-apolide-green.svg"
+                  alt=""
+                >
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="legal-links">
+        <a href="privacy.html">Privacy en cookies</a>
+        <span class="credits">
+          Website door
+          <a
+            href="https://ammartaggio.com"
+            target="_blank"
+            rel="noopener"
+          >Marta Brentan</a>
+        </span>
+      </p>
+    </section>
+  </footer>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="js/vendor/SplitText.min.js"></script>
+  <script src="js/vendor/Flip.min.js"></script>
+  <script src="js/motion.js"></script>
+  <script src="js/site.js"></script>
+  <script src="js/cursor.js"></script>
+</body>
+</html>

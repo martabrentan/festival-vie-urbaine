@@ -1,0 +1,157 @@
+/* =========================================================
+   Motion (CSS side)
+   The choreography lives in js/motion.js (GSAP).
+   Here: constant motion (linear marquees), press and hover
+   feedback, and the "Back to top" entrance.
+   Rules from Emil Kowalski's skill: transform and opacity only,
+   strong ease-out, press = scale(0.97) in 160 ms,
+   hover effects only on devices with a real pointer.
+   ========================================================= */
+
+/* ---------- Constant motion: ticker and partner logos ---------- */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track {
+  animation: marquee 30s linear infinite;
+}
+
+.partner-track {
+  animation: marquee 40s linear infinite;
+}
+
+.ticker:hover .ticker-track,
+.partner-marquee:hover .partner-track {
+  animation-play-state: paused;
+}
+
+/* SplitText masks: keep descenders */
+.split-line {
+  padding-bottom: 0.16em;
+  margin-bottom: -0.16em;
+}
+
+/* ---------- Press feedback ---------- */
+.btn,
+.pill,
+.a11y-toggle,
+.syn,
+.day-switch,
+.to-top,
+.demo-switch button {
+  transition:
+    transform 160ms var(--ease-out),
+    background-color 200ms ease,
+    color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.btn:active,
+.pill:active,
+.a11y-toggle:active,
+.syn:active,
+.day-switch:active,
+.to-top:active,
+.demo-switch button:active {
+  transform: scale(0.97);
+}
+
+.syn-sign {
+  display: inline-block;
+  transition: transform 200ms var(--ease-out);
+}
+
+.ticket.is-open .syn-sign {
+  transform: rotate(45deg);
+}
+
+.ticket {
+  transition: transform 300ms var(--ease-out);
+}
+
+/* ---------- Hover: only with a real pointer ---------- */
+@media (hover: hover) and (pointer: fine) {
+  .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px var(--shadow-blue);
+  }
+
+  .btn:active {
+    transform: scale(0.97);
+  }
+
+  .pill:hover {
+    transform: translateY(-2px);
+  }
+
+  .pill:active {
+    transform: scale(0.97);
+  }
+
+  .ticket:hover {
+    transform: translateY(-4px) rotate(-0.3deg);
+  }
+}
+
+/* ---------- Synopsis text ---------- */
+.ticket-text .more {
+  animation: fade-in 300ms var(--ease-out) both;
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+/* ---------- Back to top ---------- */
+.js .to-top {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(16px);
+  transition:
+    opacity 250ms var(--ease-out),
+    transform 250ms var(--ease-out),
+    visibility 250ms;
+}
+
+.js .to-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+/* ---------- Reduced motion: fewer, gentler animations ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ticker-track,
+  .partner-track {
+    animation: none;
+  }
+
+  .btn,
+  .pill,
+  .ticket,
+  .to-top {
+    transition:
+      background-color 200ms ease,
+      color 200ms ease,
+      opacity 200ms ease;
+  }
+
+  .ticket:hover,
+  .btn:hover,
+  .pill:hover {
+    transform: none;
+  }
+}

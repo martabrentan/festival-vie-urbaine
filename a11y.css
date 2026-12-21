@@ -1,0 +1,98 @@
+/* =========================================================
+   Accessible version (high contrast)
+   Activated by the "Accessibility" button in the header:
+   html.a11y-on
+   Every colour pair passes WCAG AA (4.5:1 or more).
+   ========================================================= */
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+
+html.a11y-on {
+  --orange: var(--a11y-orange);
+  --orange-bright: var(--a11y-orange);
+  --blue: var(--a11y-blue);
+  --blue-light: var(--a11y-blue);
+  --green: var(--a11y-green);
+  --muted: var(--a11y-muted);
+  --ticket-muted: var(--a11y-muted);
+}
+
+/* hero: cream title on a darker photo */
+.a11y-on .hero::after {
+  background-color: var(--a11y-veil);
+}
+
+.a11y-on .hero-title {
+  color: var(--cream);
+}
+
+/* free band: cream text on dark orange */
+.a11y-on .free-title {
+  color: var(--a11y-white);
+}
+
+/* active pill: white text on dark orange */
+.a11y-on .pill.is-active {
+  color: var(--a11y-white);
+}
+
+/* educator card on dark orange */
+.a11y-on .educator {
+  color: var(--a11y-white);
+}
+
+/* links underlined, buttons bolder */
+.a11y-on main a:not(.btn),
+.a11y-on .link-strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.a11y-on .btn {
+  font-weight: 700;
+}
+
+/* a little more text size in long paragraphs */
+.a11y-on .about-cols p,
+.a11y-on .block-body,
+.a11y-on .agenda,
+.a11y-on .march-text,
+.a11y-on .march-cols {
+  font-size: 17px;
+  line-height: 28px;
+}
+
+.a11y-on :focus-visible {
+  outline: 3px solid var(--ink);
+}
+
+/* no motion: still bands, normal cursor, everything visible */
+.a11y-on .ticker-track,
+.a11y-on .partner-track {
+  animation: none;
+}
+
+
+.a11y-on .marker-text {
+  clip-path: none !important;
+}
+
+.a11y-on .vf,
+.a11y-on .spot,
+.a11y-on .spot-dot {
+  display: none !important;
+}
+
+.a11y-on.has-cursor,
+.a11y-on.has-cursor * {
+  cursor: auto !important;
+}
+
+.a11y-on.has-cursor a,
+.a11y-on.has-cursor button {
+  cursor: pointer !important;
+}
+
