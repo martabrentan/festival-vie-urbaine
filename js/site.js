@@ -26,9 +26,9 @@ var ACTIVITY_NAMES = {
 
 /* Interface words in the three languages */
 var UI = {
-  en: { full: "Full", synopsis: "Synopsis ", close: "Close synopsis " },
-  fr: { full: "Complet", synopsis: "Synopsis ", close: "Fermer le synopsis " },
-  nl: { full: "Volzet", synopsis: "Synopsis ", close: "Synopsis sluiten " }
+  en: { full: "Full", synopsis: "Synopsis ", close: "Close synopsis ", more: "Read more", less: "Read less" },
+  fr: { full: "Complet", synopsis: "Synopsis ", close: "Fermer le synopsis ", more: "Lire la suite", less: "Réduire" },
+  nl: { full: "Volzet", synopsis: "Synopsis ", close: "Synopsis sluiten ", more: "Lees meer", less: "Minder" }
 };
 
 (function () {
@@ -130,6 +130,36 @@ var UI = {
       btn.setAttribute("aria-expanded", open ? "true" : "false");
       btn.firstChild.nodeValue = open ? ui.close : ui.synopsis;
     });
+  });
+
+  /* ---------- Biographies: "Read more" on phones ---------- */
+  var phone = window.matchMedia("(max-width: 760px)");
+
+  document.querySelectorAll(".teacher > p, .educator > p").forEach(function (bio) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "bio-more";
+    btn.textContent = ui.more;
+    btn.setAttribute("aria-expanded", "false");
+    bio.insertAdjacentElement("afterend", btn);
+
+    btn.addEventListener("click", function () {
+      var open = bio.classList.toggle("is-open");
+      btn.textContent = open ? ui.less : ui.more;
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      if (window.ScrollTrigger) {
+        window.ScrollTrigger.refresh();
+      }
+    });
+
+    function check() {
+      bio.classList.toggle("bio-clamp", phone.matches);
+      btn.hidden = !phone.matches || (!bio.classList.contains("is-open") && bio.scrollHeight <= bio.clientHeight + 2);
+    }
+
+    check();
+    phone.addEventListener("change", check);
+    window.addEventListener("load", check);
   });
 
   /* ---------- Places full: waiting list message ---------- */

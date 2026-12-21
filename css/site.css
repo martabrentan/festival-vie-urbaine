@@ -972,6 +972,40 @@ body[data-day="sun"] [data-day="sat"] {
   cursor: pointer;
 }
 
+/* Biographies shortened on phones */
+.bio-more {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  .bio-clamp:not(.is-open) {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 6;
+  }
+
+  .bio-more {
+    display: inline-block;
+    align-self: flex-start;
+    margin-top: 12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    cursor: pointer;
+  }
+
+  .bio-more[hidden] {
+    display: none;
+  }
+}
+
 .syn-sign {
   display: inline-block;
   transition: transform 0.3s ease;
@@ -2308,7 +2342,8 @@ body[data-footer="photo"] .loop {
 
   .partners {
     height: auto;
-    padding: 60px 0 60px;
+    min-height: 0;
+    padding: 60px 0 96px;
   }
 
   .partners-title {
@@ -2346,5 +2381,19 @@ body[data-footer="photo"] .loop {
 @media (max-width: 760px) {
   .hero-content--b {
     gap: 40px;
+  }
+}
+
+/* Phones: facilitator cards use the full width of the block */
+@media (max-width: 760px) {
+  .block--march .teachers-grid--march {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    width: 100%;
+  }
+
+  .block--march .teachers-grid--march .teacher {
+    width: auto;
+    max-width: none;
   }
 }
