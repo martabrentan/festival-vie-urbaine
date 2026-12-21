@@ -2403,3 +2403,16 @@ body[data-footer="photo"] .loop {
     max-width: none;
   }
 }
+
+/* Tablet and phone: the three orange marks sit right after "VIE", as on desktop */
+@media (max-width: 1100px) {
+  .hb-2::after {
+    content: "";
+    display: inline-block;
+    width: 0.5em;
+    height: 0.56em;
+    margin-left: 0.02em;
+    vertical-align: 0.42em;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 100'%3E%3Cg fill='none' stroke='%23f78c49' stroke-width='9' stroke-linecap='round'%3E%3Cpath d='M14 46 L34 8'/%3E%3Cpath d='M22 62 L64 32'/%3E%3Cpath d='M30 78 L80 62'/%3E%3C/g%3E%3C/svg%3E") no-repeat center / contain;
+  }
+}
