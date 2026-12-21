@@ -1457,6 +1457,10 @@ body[data-day="sun"] [data-day="sat"] {
   margin-top: 33px;
 }
 
+.teacher-photo--low {
+  object-position: center 78%;
+}
+
 .teacher-photo--top {
   object-position: center 25%;
 }
